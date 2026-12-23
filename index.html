@@ -4,6 +4,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
 
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
   <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
   <link rel="stylesheet" href="style.css">
   
@@ -11,6 +15,50 @@
 
 </head>
 <body>
-
+  <main class="card">
+    <section class="result">
+      <h1 class="title">Your Result</h1>
+      <div class="circle">
+        <p class="score">76</p>
+        <p class="out-of">of 100</p>
+      </div>
+      <p class="description">Great</p>
+      <p>You scored higher than 65% of the people who have taken these tasts</p>
+    </section>
+    <section class="summary">
+      <h2>Summary</h2>
+      <ul>
+        <li class="reaction">
+          <div>
+            <img src="./assets/images/icon-reaction.svg" alt="Reaction">
+            <span>Reaction</span>
+          </div>
+          <p><strong>80</strong> / 100</p>
+        </li>
+        <li class="memory">
+          <div>
+            <img src="./assets/images/icon-memory.svg" alt="Memory">
+            <span>Memory</span>
+          </div>
+          <p><strong>92</strong> / 100</p>
+        </li>
+        <li class="verbal">
+          <div>
+            <img src="./assets/images/icon-verbal.svg" alt="Verbal">
+            <span>Verbal</span>
+          </div>
+          <p><strong>88</strong> / 100</p>
+        </li>
+        <li class="visual">
+          <div>
+            <img src="./assets/images/icon-visual.svg" alt="Visual">
+            <span>Visual</span>
+          </div>
+          <p><strong>76</strong> / 100</p>
+        </li>
+      </ul>
+      <button>Continue</button>
+    </section>
+  </main>
 </body>
-</html>
+</html> 
