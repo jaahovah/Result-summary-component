@@ -121,3 +121,31 @@ button {
 button:hover {
   background: linear-gradient(to bottom, hsl(252, 100%, 67%), hsl(241, 81%, 54%));
 }
+
+@media (min-width: 768px) {
+    body {
+        background-color: hsl(221, 100%, 96%);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+    }
+    .card {
+        background-color: hsl(0, 0%, 100%);
+        display: flex;
+        gap: 32px;
+        max-width: 730px;
+        width: 100%;
+        border-radius: 32px;
+        box-shadow: 0 30px 60px hsla(224, 30%, 27%, 0.15);
+    }
+    .result {
+        width:50%;
+        border-radius:32px;
+        padding:38px 54px 45px;
+    }
+    .summary {
+        width:50%;
+        padding: 38px 54px 45px;
+    }
+}
